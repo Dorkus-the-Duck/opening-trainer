@@ -17,10 +17,11 @@ import { exploreView } from './views/explore.js';
 import { libraryView, editorView } from './views/library.js';
 import { proposalsView } from './views/proposals.js';
 import { matesView, mateLessonView, matePracticeView } from './views/mates.js';
+import { playView } from './views/play.js';
 import { openFeedback } from './feedback.js';
 import { startTour } from './tour.js';
 
-const VIEWS = { home: homeView, opening: openingView, session: sessionView, explore: exploreView, library: libraryView, editor: editorView, proposals: proposalsView, mates: matesView, mateLesson: mateLessonView, matePractice: matePracticeView };
+const VIEWS = { home: homeView, opening: openingView, session: sessionView, explore: exploreView, library: libraryView, editor: editorView, proposals: proposalsView, mates: matesView, mateLesson: mateLessonView, matePractice: matePracticeView, play: playView };
 
 let cleanup = null;
 let currentView = 'home';
@@ -65,6 +66,7 @@ export function renderNav() {
       disabled: !due,
       onClick: () => go('session', { mode: 'review', queue: dueCards() }),
     }, 'Review', h('span', { class: 'badge' + (due ? ' hot' : '') }, String(due))),
+    item('play', '⚔ Play'),
     item('explore', 'Explore & Study'),
     item('mates', '♛ Checkmates'),
     item('library', 'My Lines'),

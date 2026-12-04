@@ -334,3 +334,12 @@ body.web #main { padding-bottom: env(safe-area-inset-bottom); }
 .level-chip:hover:not(:disabled) { border-color: var(--accent); }
 .level-chip.on { border-color: var(--accent); background: #2b3b26; }
 .level-chip.locked { opacity: .45; cursor: default; }
+
+/* play an opening vs the computer */
+.play-setup { margin-bottom: 0; }
+.play-setup h3 { margin-top: 0; }
+.play-form { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.play-form .select { width: 100%; }
+@media (max-width: 700px) { .play-form { grid-template-columns: 1fr; } }
+.play-summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.play-summary .row { margin-top: 0; }

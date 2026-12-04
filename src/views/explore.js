@@ -77,6 +77,11 @@ export function exploreView(root, params = {}) {
       cur = params.toPly !== undefined ? pathIdAt(params.toPly) : 0;
       title = `${v.openingName}: ${v.name}`;
     }
+  } else if (params.moves) {
+    let id = 0;
+    for (const san of params.moves) id = addMove(id, san);
+    cur = id;
+    title = params.title || 'Game';
   } else if (params.study) {
     const st = store.data.studies.find((x) => x.id === params.study);
     if (st) { restore(st.startFen, st.nodes, st.cur); title = st.name; }
