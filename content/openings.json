@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": "2026-10-31",
+  "version": 3,
+  "updated": "2026-12-05",
   "openings": [
     {
       "id": "caro-kann",
@@ -249,6 +249,41 @@
             ["Qe1", "A typical regrouping: the queen heads for h4 or g3 to join a kingside attack, and lifts the pin on the f3-knight."],
             ["Rae8", "Black brings the last rook to the centre. A balanced middlegame: White has the freer game, Black a rock-solid e5-pawn."]
           ]
+        },
+        {
+          "id": "ck-tartakower",
+          "name": "Tartakower Variation (4...Nf6 5.Nxf6+ exf6)",
+          "summary": "Black lets White take on f6 and recaptures with the e-pawn. Black's pawns are damaged, but in return Black gets fast development, open lines and a very safe king.",
+          "plans": {
+            "w": "Develop calmly (c3, Bd3, Qc2, Ne2, O-O) and avoid wild attacks. Your trump is the healthy queenside pawn majority, which can make a passed pawn in the endgame, so trades usually help you.",
+            "b": "Use your quick development: bishop to d6, castle, rook to the open e-file, knight via d7 to f8. Keep pieces on and play actively, because the endgame favours White's better pawns."
+          },
+          "moves": [
+            ["e4", "Grabs central space and opens lines for the queen and the f1-bishop."],
+            ["c6", "Prepares ...d5 so that if White ever plays exd5, Black can recapture with the c-pawn and keep a pawn in the centre."],
+            ["d4", "Takes the full centre while Black spends a move on c6."],
+            ["d5", "The point of 1...c6: hit e4 right away."],
+            ["Nc3", "Defends e4 with a developing move and lets Black decide whether to take."],
+            ["dxe4", "Black gives up the centre pawn. This is the main road of the Caro-Kann."],
+            ["Nxe4", "Recaptures and centralises the knight."],
+            ["Nf6", "Black challenges the knight right away, instead of 4...Bf5 or 4...Nd7. If White takes on f6, Black has to recapture with a pawn."],
+            ["Nxf6+", "White takes with check and damages Black's pawns."],
+            ["exf6", "The Tartakower Variation. Black's kingside pawns are doubled, and White now has a healthy 4-against-3 majority on the queenside. In return the f8-bishop and queen are free at once, the e-file is open and the f6 pawn shields Black's king. (5...gxf6 is the sharper Bronstein–Larsen.)"],
+            ["c3", "A quiet, solid move that supports d4. White plans Bd3, Qc2, Ne2 and castling."],
+            ["Bd6", "The bishop's best diagonal: it points at h2 and White's kingside."],
+            ["Bd3", "White's bishop also takes its best diagonal, pointing at h7."],
+            ["O-O", "Black castles at once. The f6 pawn makes the king very safe."],
+            ["Qc2", "Lines up queen and bishop on h7. White threatens Bxh7+, winning a pawn."],
+            ["h6", "Moves the pawn off the bishop's diagonal, so there's nothing left to take on h7. This is the Perlis Line."],
+            ["Ne2", "The knight goes to e2 instead of f3, where ...Bg4 could pin it. From e2 it can go to g3 or f4."],
+            ["Re8", "Takes the open e-file and pins the e2-knight to White's king."],
+            ["O-O", "Castles and ends the pin."],
+            ["Nd7", "Black's last minor piece starts its trip to f8."],
+            ["Be3", "Develops the last minor piece, protects d4 and connects the rooks."],
+            ["Nf8", "On f8 the knight guards h7 and can come to g6 or e6 later."],
+            ["Rad1", "Puts the rook behind the d-pawn, ready for d4–d5 or c3–c4 later."],
+            ["Qc7", "Connects Black's rooks and lines the queen up behind the d6-bishop toward h2. The position is level: White has the better pawns for an endgame, while Black has active pieces and a safe king."]
+          ]
         }
       ]
     },
@@ -407,7 +442,9 @@
         },
         {
           "id": "it-fried-liver",
-          "intentional": [9],
+          "intentional": [
+            9
+          ],
           "name": "Fried Liver Attack (punishing 5...Nxd5)",
           "sides": [
             "w"
@@ -472,6 +509,56 @@
             ["b5", "Gains space with tempo."],
             ["Bc2", "The bishop settles on c2, exactly like the Ruy Lopez."],
             ["c5", "Grabs queenside space. It's a Closed Ruy Lopez structure: White prepares d4 or Nbd2–f1–g3, and Black expands on the queenside."]
+          ]
+        }
+      ]
+    },
+    {
+      "overview": ["In the Petrov (also called the Russian Game) Black ignores the attack on e5 and hits White's e4 pawn instead. The result is often a symmetrical, open position where Black has few weaknesses. Top players use it as a reliable drawing weapon, but it is full of traps for whoever copies moves without thinking.", "White has two main answers: 3.Nxe5, the main line, and 3.d4, the Modern Attack, which opens the centre at once. The Steinitz Attack (3.d4 exd4 4.e5 Ne4 5.Qe2) is a sharp side road of the Modern Attack: White kicks the f6-knight and then chases it with the queen."],
+      "plans": {
+        "w": "Use your extra move to get a lead in development and space. Kick Black's knights around, castle (often long) and use the open centre files before Black finishes development.",
+        "b": "Stay calm and copy White's development where it is safe. Watch for tricks on the e-file while your king is still on e8, and look for ...d5 or ...d6 to free your pieces."
+      },
+      "id": "petrov",
+      "name": "Petrov's Defence",
+      "eco": "C42–C43",
+      "moves": "1.e4 e5 2.Nf3 Nf6",
+      "blurb": "Black answers 2.Nf3 by counterattacking e4 instead of defending e5. Solid, symmetrical and very hard to beat.",
+      "variations": [
+        {
+          "id": "petrov-steinitz",
+          "name": "Steinitz Attack (3.d4 exd4 4.e5 Ne4 5.Qe2)",
+          "summary": "White opens the centre, kicks the f6-knight with e5 and chases it with Qe2. Black regroups with ...Nc5 and ...Ne6, then frees the game with ...d6.",
+          "plans": {
+            "w": "Win back the d4 pawn, develop quickly with Be3 and Nd2, and castle long so your rook lands on the open d-file. Your extra space and freer pieces give you the easier game.",
+            "b": "Keep the knight safe (c5, then e6, where it blocks the e-file), break with ...d6 to get rid of the e5 pawn, then develop with ...Be7 and castle short. You end up solid with no weaknesses."
+          },
+          "moves": [
+            ["e4", "Grabs central space and opens lines for the queen and the f1-bishop."],
+            ["e5", "Takes an equal share of the centre and opens lines for Black's own queen and bishop."],
+            ["Nf3", "Develops with an attack on the e5 pawn."],
+            ["Nf6", "Petrov's Defence. Instead of defending e5, Black hits e4 back. Black aims for a solid, balanced game with very few weaknesses."],
+            ["d4", "The Modern Attack. White opens the centre at once instead of taking on e5 (3.Nxe5 is the main line)."],
+            ["exd4", "Black takes the pawn. 3...Nxe4 is the other main answer."],
+            ["e5", "Kicks the f6-knight with tempo and gains space."],
+            ["Ne4", "The knight jumps forward instead of retreating to g8 or d5. It is active on e4, but nothing defends it there."],
+            ["Qe2", "The Steinitz Attack. The queen attacks the undefended e4-knight, protects e5 and lines up on the e-file against Black's king, which is still on e8. The downside: it blocks the f1-bishop for now."],
+            ["Nc5", "The safest square. The knight is out of the queen's reach and can later go to e6 to block the e-file. (5...Bb4+ is the main alternative.)"],
+            ["Nxd4", "Wins back the pawn. Material is level, and White keeps a space-gaining pawn on e5."],
+            ["Nc6", "Develops and attacks the d4-knight. This is the Bardeleben Variation."],
+            ["Be3", "Defends the knight with a developing move and clears the way for queenside castling. (7.Nxc6 is the simpler option.)"],
+            ["Nxd4", "Trades off White's well-placed knight."],
+            ["Bxd4", "Recaptures. The bishop is strong on d4, where it backs up e5 and looks at Black's kingside."],
+            ["Ne6", "Hits the bishop and goes to a solid square. On e6 the knight blocks the e-file, so White's queen can't bother Black's king. (8...Qh4 is a sharper try.)"],
+            ["Be3", "Retreats but stays active, covering c5 and d4."],
+            ["d6", "Black strikes at e5 right away to open the f8-bishop and free the position."],
+            ["exd6", "White trades rather than allow ...dxe5. The centre opens up."],
+            ["Qxd6", "Recaptures and centralises the queen. Both sides now race to finish development."],
+            ["Nd2", "Develops the last minor piece (it can go to f3, e4 or c4 later) and clears the way to castle long."],
+            ["Be7", "Develops and gets ready to castle short."],
+            ["O-O-O", "Castles long: the king is safe on c1 and the rook lands straight on the open d-file, facing Black's queen."],
+            ["O-O", "Black castles short. With the kings on opposite sides, each side can later push pawns at the other's king."],
+            ["Nf3", "The knight goes to its best square, covering d4, e5 and g5. White is slightly better: freer pieces and the d-file. Black is solid with no weaknesses and close to equal."]
           ]
         }
       ]
